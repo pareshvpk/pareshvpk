@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/space-banner.svg" alt="Paresh Kumar — Building Intelligence at the Edge" width="100%">
+<img src="assets/earth-banner.png" alt="Paresh Kumar — Building Intelligence at the Edge" width="100%">
 
 # Paresh Kumar
 
