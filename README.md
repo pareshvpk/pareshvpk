@@ -1,32 +1,59 @@
 <div align="center">
 
-<img src="assets/earth-banner.png" alt="Paresh Kumar — Building Intelligence at the Edge" width="100%">
+# Hi 👋 I'm Paresh Kumar
 
-# Paresh Kumar
+**Electronics & Communication Engineering Undergraduate • Embedded Systems & Edge AI**
 
-**Embedded Systems · Edge AI · Computer Vision**<br>
-*Building Intelligence at the Edge*
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=58BDE0&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Embedded+Systems+Developer;Edge+AI+Engineer;Computer+Vision+Engineer;IoT+Developer" alt="Embedded Systems Developer">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&amp;logo=linkedin&amp;logoColor=white)](https://www.linkedin.com/in/vpareshkumar/) [![Email](https://img.shields.io/badge/Email-Contact-246A91?style=flat&amp;logo=gmail&amp;logoColor=white)](mailto:pareshkumar2710@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-pareshvpk-30363D?style=flat&amp;logo=github&amp;logoColor=white)](https://github.com/pareshvpk)
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;pause=1100&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=470&amp;lines=Embedded+Systems+Developer;Edge+AI+Engineer;Computer+Vision+Engineer;Building+Intelligence+at+the+Edge" alt="Embedded Systems, Edge AI, and Computer Vision">
 
 </div>
 
-## Mission Profile
+## 🌐 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vpareshkumar/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pareshvpk)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pareshkumar2710@gmail.com)
+
+</div>
+
+## 💻 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,py,pytorch,tensorflow,opencv,androidstudio,git,github,linux,docker&amp;perline=11" alt="C, C++, Python, PyTorch, TensorFlow, OpenCV, Android Studio, Git, GitHub, Linux, and Docker">
+
+![Arm](https://img.shields.io/badge/Arm-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-315A85?style=for-the-badge&logo=onnx&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-5C27E9?style=for-the-badge)
+![Firmware](https://img.shields.io/badge/Firmware-374151?style=for-the-badge)
+![IoT](https://img.shields.io/badge/IoT-087F8C?style=for-the-badge)
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+<img src="https://streak-stats.demolab.com/?user=pareshvpk&amp;theme=github-dark-blue" alt="Paresh Kumar’s GitHub contributions and streaks">
+</div>
+
+## 📈 Contribution Graph
+
+<div align="center">
+<a href="https://github.com/pareshvpk#overview"><img src="https://ghchart.rshah.org/58a6ff/pareshvpk" alt="Paresh Kumar’s GitHub contribution calendar"></a>
+</div>
+
+## ✍️ Random Dev Quote
+
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=dark" alt="Random developer quote">
+</div>
+
+<details>
+<summary>About and featured engineering projects</summary>
 
 I'm a third-year B.E. Electronics and Communication Engineering student building across hardware, firmware and AI. My work connects real-world sensing and computer vision with on-device inference, optimization, benchmarking and validation—taking systems beyond the notebook toward deployment.
-
-## Technical Arsenal
-
-| Area | Tools and technologies |
-| --- | --- |
-| **Languages** | C · C++ · Python |
-| **AI & vision** | PyTorch · TensorFlow · OpenCV · ONNX Runtime · YOLO |
-| **Embedded & edge** | Arm · Android · sensors · firmware · IoT |
-| **Engineering** | Git · GitHub · Linux · Docker · testing |
-
-## Featured Engineering Projects
 
 ### [BhashaBridge V4](https://github.com/pareshvpk/BhashaBridgeV4-ARM-AI-Optimization)
 
@@ -52,17 +79,7 @@ Two complementary inspection paths: a CNN classifies WM-811K wafer-map patterns,
 
 `CNN` `TensorFlow` `PyTorch` `YOLOv8-OBB` `WM-811K`
 
-## GitHub Telemetry
-
-<img src="https://github-readme-stats.vercel.app/api?username=pareshvpk&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics for pareshvpk" width="48%"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pareshvpk&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages in public repositories" width="40%">
-
-[Explore repositories and languages](https://github.com/pareshvpk?tab=repositories) · [View contribution activity](https://github.com/pareshvpk#overview)
-
-## Contribution Orbit
-
-Follow the live contribution calendar and activity on [my GitHub profile](https://github.com/pareshvpk#overview).
-
-## Engineering Direction
+### Engineering direction
 
 ```text
 Sensors / Camera → Embedded Firmware → Data / Vision Pipeline
@@ -71,12 +88,4 @@ Sensors / Camera → Embedded Firmware → Data / Vision Pipeline
 
 Future portfolio directions include TinyML human activity recognition, real-time edge vision, an embedded firmware platform, and an Edge AI optimization and benchmark suite.
 
-## Mission Log
-
-**Detailed CV / Mission Log — Coming Soon**
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&amp;logo=linkedin&amp;logoColor=white)](https://www.linkedin.com/in/vpareshkumar/) [![Email](https://img.shields.io/badge/Email-Contact-246A91?style=flat&amp;logo=gmail&amp;logoColor=white)](mailto:pareshkumar2710@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-pareshvpk-30363D?style=flat&amp;logo=github&amp;logoColor=white)](https://github.com/pareshvpk)
-
-<div align="center"><sub>DESIGN · MEASURE · OPTIMIZE · VALIDATE</sub></div>
+</details>
