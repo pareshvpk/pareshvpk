@@ -22,13 +22,14 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,py,pytorch,tensorflow,opencv,androidstudio,git,github,linux,docker&amp;perline=11" alt="C, C++, Python, PyTorch, TensorFlow, OpenCV, Android Studio, Git, GitHub, Linux, and Docker">
+<img src="https://skillicons.dev/icons?i=c,cpp,py,kotlin,ts,pytorch,tensorflow,opencv,androidstudio,react,fastapi,linux,docker,git&amp;perline=7" alt="C, C++, Python, Kotlin, TypeScript, PyTorch, TensorFlow, OpenCV, Android Studio, React, FastAPI, Linux, Docker, and Git">
 
 ![Arm](https://img.shields.io/badge/Arm-0091BD?style=for-the-badge&logo=arm&logoColor=white)
 ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-315A85?style=for-the-badge&logo=onnx&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-5C27E9?style=for-the-badge)
-![Firmware](https://img.shields.io/badge/Firmware-374151?style=for-the-badge)
-![IoT](https://img.shields.io/badge/IoT-087F8C?style=for-the-badge)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics_YOLO-5C27E9?style=for-the-badge)
+![ExecuTorch](https://img.shields.io/badge/ExecuTorch-EE4C2C?style=for-the-badge)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 </div>
 
